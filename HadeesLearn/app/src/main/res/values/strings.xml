@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Hadees Learn</string>
+    <string name="welcome_tagline">74 selected hadiths with Arabic, Urdu meaning and tashree.</string>
+    <string name="get_started">Continue to login</string>
+    <string name="demo_account_notice">Demo account only. Account data stays on this device; no email is sent.</string>
+
+    <string name="login_title">Sign in</string>
+    <string name="login_intro">Continue with your email or username.</string>
+    <string name="identifier_hint">Email or username</string>
+    <string name="password_hint">Password</string>
+    <string name="forgot_password">Forgot password?</string>
+    <string name="login_button">Login</string>
+    <string name="no_account">New to Hadees Learn?</string>
+    <string name="register_button">Create an account</string>
+    <string name="error_identifier_required">Enter your email or username.</string>
+    <string name="error_password_required">Enter your password.</string>
+    <string name="error_login_invalid">Email/username or password is incorrect.</string>
+
+    <string name="register_title">Create account</string>
+    <string name="register_intro">Create a local demo account to continue.</string>
+    <string name="name_hint">Name</string>
+    <string name="email_hint">Email address</string>
+    <string name="confirm_password_hint">Confirm password</string>
+    <string name="create_account">Register</string>
+    <string name="back_to_login">Back to login</string>
+    <string name="error_name_required">Enter your name.</string>
+    <string name="error_email_invalid">Enter a valid email address.</string>
+    <string name="error_password_short">Use at least 8 characters.</string>
+    <string name="error_password_mismatch">Passwords do not match.</string>
+    <string name="error_email_exists">An account already uses this email.</string>
+    <string name="registration_complete">Account created. You are signed in.</string>
+
+    <string name="forgot_title">Forgot password?</string>
+    <string name="recovery_intro">Enter the email used to register. Recovery is simulated on this device; no email will be sent.</string>
+    <string name="start_recovery">Continue to reset</string>
+    <string name="error_recovery_account_missing">No local account was found for this email.</string>
+    <string name="reset_title">Set a new password</string>
+    <string name="reset_email_label">Demo reset for %1$s</string>
+    <string name="reset_demo_note">This reset is simulated on this device. Choose a new password below; no email has been sent.</string>
+    <string name="new_password_hint">New password</string>
+    <string name="save_new_password">Save new password</string>
+    <string name="password_reset_complete">Password changed. Sign in with the new password.</string>
+    <string name="error_recovery_expired">This recovery session has expired. Start again.</string>
+
+    <string name="dashboard_greeting">Salaam, %1$s</string>
+    <string name="dashboard_subtitle">Choose a section to continue your learning.</string>
+    <string name="modules_title">Learning modules</string>
+    <string name="module_hadith_title">Hadith library</string>
+    <string name="module_hadith_subtitle">Read 74 selected hadiths with references</string>
+    <string name="module_translation_title">Urdu translations</string>
+    <string name="module_translation_subtitle">Read concise Urdu meanings</string>
+    <string name="module_explanation_title">Short explanations</string>
+    <string name="module_explanation_subtitle">Explore brief Urdu learning notes</string>
+    <string name="dashboard_offline_note">Hadiths, translations and notes are available offline.</string>
+    <string name="profile_button">Profile</string>
+    <string name="profile_title">Your profile</string>
+    <string name="profile_demo_note">Demo account stored on this device. This is not an online account.</string>
+    <string name="logout">Log out</string>
+
+    <string name="home_eyebrow">A pocket reading companion</string>
+    <string name="home_subtitle">Selected hadiths · Arabic, Urdu and tashree</string>
+    <string name="continue_label">YOUR READING PLACE</string>
+    <string name="continue_meta">Hadith %1$d of %2$d · Pick up where you left off</string>
+    <string name="continue_reading">Continue reading →</string>
+    <string name="collection_title">Hadith library</string>
+    <string name="collection_subtitle">Tap an entry for Arabic, Urdu meaning, tashree and source.</string>
+    <string name="collection_count">%1$d HADITHS</string>
+    <string name="offline_note">Read offline · Source links are included with each hadith</string>
+    <string name="hadith_reference">%1$s</string>
+    <string name="hadith_meta">HADITH %1$d OF %2$d</string>
+    <string name="back">Back</string>
+    <string name="book_name">Hadith library</string>
+    <string name="arabic_matn">ARABIC MATN</string>
+    <string name="urdu_translation_label">آسان اردو ترجمہ</string>
+    <string name="short_explanation_label">مختصر وضاحت</string>
+    <string name="source_link">Source: open original reference ↗</string>
+    <string name="source_note_label">Selected matn and educational note. Open the source for the complete narration and context.</string>
+    <string name="previous_hadith">Previous</string>
+    <string name="next_hadith">Next hadith</string>
+</resources>

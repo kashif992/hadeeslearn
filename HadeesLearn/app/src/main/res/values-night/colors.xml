@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="bg">#111A16</color>
+    <color name="surface">#1B2721</color>
+    <color name="primary">#A8CDB6</color>
+    <color name="on_primary">#14291F</color>
+    <color name="on_primary_muted">#345445</color>
+    <color name="text">#E8EEE8</color>
+    <color name="text_secondary">#A7B4AA</color>
+    <color name="card_border">#2D3B33</color>
+    <color name="arabic_surface">#202E26</color>
+    <color name="accent">#D8C086</color>
+    <color name="number_badge">#26372E</color>
+</resources>
